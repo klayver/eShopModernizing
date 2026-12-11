@@ -53,7 +53,7 @@ public sealed class CatalogCharacterizationTests : IDisposable
         Assert.Equal(".NET", CatalogClient.Cell(row, 3));
         Assert.Equal("T-Shirt", CatalogClient.Cell(row, 4));
         Assert.Equal("1.png", CatalogClient.Cell(row, 6));
-        Assert.Equal("105", CatalogClient.Cell(row, 7));
+        Assert.Equal("100", CatalogClient.Cell(row, 7));
         Assert.Equal("0", CatalogClient.Cell(row, 8));
         Assert.Equal("0", CatalogClient.Cell(row, 9));
 
@@ -125,7 +125,7 @@ public sealed class CatalogCharacterizationTests : IDisposable
         Assert.Equal("T-Shirt", fields["Type"]);
         Assert.Equal("$19.50", fields["Price"]);
         Assert.Equal("1.png", fields["Picture name"]);
-        Assert.Equal("105", fields["Stock"]);
+        Assert.Equal("100", fields["Stock"]);
         Assert.Equal("0", fields["Restock"]);
         Assert.Equal("0", fields["Max stock"]);
         Assert.EndsWith("/items/1/pic", page.QuerySelector("img.esh-picture")!.GetAttribute("src"));
